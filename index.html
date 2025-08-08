@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Escapa de la Casa</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div id="overlay"></div>
+  <div id="game-container">
+    <h1>Escapa de la Casa</h1>
+    <p id="scene-text">Despiertas en una habitación oscura...</p>
+    <div id="choices">
+      <button onclick="choose('explorar')">Explorar la habitación</button>
+      <button onclick="choose('gritar')">Gritar por ayuda</button>
+    </div>
+  </div>
+
+  <!-- Audios -->
+  <audio id="ambient-sound" src="assets/ambient.mp3" loop autoplay></audio>
+  <audio id="screamer-sound" src="assets/screamer.mp3"></audio>
+
+  <!-- Screamer -->
+  <img id="screamer-image" src="assets/chica.png" alt="Screamer" style="display: none;">
+
+  <script src="script.js"></script>
+</body>
+</html>
